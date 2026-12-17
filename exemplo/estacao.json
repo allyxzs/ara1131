@@ -1,0 +1,37 @@
+{
+    "stations": [
+        {
+            "desk_above_elbow_cm": 1,
+            "elbow_angle_deg": 98,
+            "feet_gap_cm": 0,
+            "knee_angle_deg": 100,
+            "lumbar_gap_cm": 2,
+            "screen_distance_cm": 65,
+            "screen_top_below_eye_cm": 8,
+            "station": "Home office \u2014 Ana",
+            "wrist_angle_deg": 6
+        },
+        {
+            "desk_above_elbow_cm": 7,
+            "elbow_angle_deg": 78,
+            "feet_gap_cm": 4,
+            "knee_angle_deg": 84,
+            "lumbar_gap_cm": 11,
+            "screen_distance_cm": 42,
+            "screen_top_below_eye_cm": 32,
+            "station": "Laptop on kitchen table",
+            "wrist_angle_deg": 24
+        },
+        {
+            "desk_above_elbow_cm": -5,
+            "elbow_angle_deg": 118,
+            "feet_gap_cm": 0,
+            "knee_angle_deg": 116,
+            "lumbar_gap_cm": 5,
+            "screen_distance_cm": 92,
+            "screen_top_below_eye_cm": -6,
+            "station": "Studio desk",
+            "wrist_angle_deg": 14
+        }
+    ]
+}
